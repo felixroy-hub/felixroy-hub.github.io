@@ -47,14 +47,17 @@
             width: 100%; 
             aspect-ratio: 16 / 9; 
             background-color: #1e1e1e; 
+            overflow: hidden;
         }
-        .video-wrapper iframe { 
+        .video-wrapper iframe,
+        .video-wrapper video { 
             position: absolute; 
             top: 0; 
             left: 0; 
             width: 100%; 
             height: 100%; 
             border: 0; 
+            object-fit: cover;
         }
         
         /* Bildergalerie */
@@ -80,7 +83,7 @@
     <h1>Editorial Serie – Berlin</h1>
     <p class="description">Hier steht eine kurze Beschreibung zu deinem Projekt, deiner Rolle (z. B. Kamera, Schnitt, Art Direction) und dem Kunden.</p>
 
-<!-- Video-Bereich (2 eigene MP4-Videos, ca. 7 MB, ohne Branding) -->
+    <!-- Video-Bereich (2 eigene MP4-Videos, ohne Branding) -->
     <div class="video-section">
         
         <!-- VIDEO 1 -->
