@@ -1,15 +1,14 @@
-
 <!DOCTYPE html>
 <html lang="de">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Editorial Serie – Berlin | Projekt</title>
+    <title>Projekt Titel | Portfolio</title>
     <style>
         body { 
-            font-family: Arial, sans-serif; 
-            background-color: #111111; 
-            color: #f4f4f4; 
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; 
+            background-color: #0e0e10; 
+            color: #f4f4f6; 
             max-width: 1100px; 
             margin: 0 auto; 
             padding: 40px 20px; 
@@ -19,42 +18,60 @@
             display: inline-block; 
             margin-bottom: 30px; 
             text-decoration: none; 
-            color: #aaaaaa; 
-            font-weight: bold; 
-            transition: color 0.2s ease;
+            color: #9e9ea7; 
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: color 0.3s ease;
         }
         .back-link:hover { 
-            color: #ffffff; 
+            color: #d4af37; 
         }
         h1 { 
             margin-bottom: 10px; 
-            color: #ffffff;
+            color: #f4f4f6;
         }
         .description { 
             max-width: 700px; 
             margin-bottom: 40px; 
-            color: #bbbbbb; 
+            color: #9e9ea7; 
         }
-        
-        /* Bildergalerie im 16:9-Format */
+
+        /* Bildergalerie */
         .project-gallery { 
             display: grid; 
-            grid-template-columns: repeat(auto-fit, minmax(450px, 1fr)); 
+            grid-template-columns: 1fr; 
             gap: 25px; 
+            margin-bottom: 35px;
         }
         .project-gallery img { 
             width: 100%; 
-            aspect-ratio: 16 / 9; 
-            object-fit: cover; 
+            height: auto; 
             display: block; 
-            background-color: #1e1e1e; 
+            background-color: #18181c; 
         }
 
-        /* Auf kleinen Handy-Bildschirmen 1 Spalte statt 2 */
-        @media (max-width: 600px) {
-            .project-gallery {
-                grid-template-columns: 1fr;
-            }
+        /* Video-Bereich im 16:9-Format für Vimeo */
+        .video-section {
+            display: flex;
+            flex-direction: column;
+            gap: 35px;
+            margin-bottom: 45px;
+        }
+        .video-wrapper { 
+            position: relative; 
+            width: 100%; 
+            aspect-ratio: 16 / 9; 
+            background-color: #18181c; 
+            overflow: hidden;
+        }
+        .video-wrapper iframe { 
+            position: absolute; 
+            top: 0; 
+            left: 0; 
+            width: 100%; 
+            height: 100%; 
+            border: 0; 
         }
     </style>
 </head>
@@ -65,40 +82,29 @@
 
     <!-- Projekttitel & Beschreibung -->
     <h1>Editorial Serie – Berlin</h1>
-    <p class="description">Hier steht eine kurze Beschreibung zu deiner Fotostrecke, dem Konzept oder dem Kunden.</p>
+    <p class="description">Hier steht eine kurze Beschreibung zu deinem Projekt, deiner Rolle (z. B. Kamera, Schnitt, Art Direction) und dem Kunden.</p>
 
-    <!-- Deine Projekt-Bilder -->
+    <!-- Bildergalerie -->
     <div class="project-gallery">
-        <img src="ITZ-Papierkram.jpg" alt="Ansicht 1">
-        <img src="ITZ-Wahlen.jpg" alt="Ansicht 2">
-        <img src="ITZ Handel.jpg" alt="Ansicht 3">
-        <img src="‎‎ITZ GreenIT.jpg" alt="Ansicht 4">
-          <img src="ITZ SoMe.jpeg" alt="Ansicht 5">
-        <img src="‎‎ITZ Aktivierung.jpg" alt="Ansicht 6">
+        <img src="itz-papierkram.webp" alt="Papierkram">
     </div>
-
-    <!-- Video-Bereich (2 Videos im 16:9-Format) -->
+    
+    <!-- Video-Bereich (2 Vimeo-Videos) -->
     <div class="video-section">
         
-        <!-- VIDEO 1 -->
+        <!-- VIDEO 1 (116117-Notaufnahme) -->
         <div class="video-wrapper">
-            <video src="ITZ Elwis.mov" poster="vorschau1.jpg" controls playsinline></video>
-        </div>
-        
-        <!-- VIDEO 2 -->
-        <div class="video-wrapper">
-            <video src="ITZ Digitalisierung.mov" poster="vorschau1.jpg" controls playsinline></video>
-        </div>
-
-        <!-- VIDEO 3 -->
-        <div class="video-wrapper">
-            <video src="ITZ Handel.mov" poster="vorschau1.jpg" controls playsinline></video>
+            <iframe 
+                src="https://player.vimeo.com/video/1252764996" 
+                title="Elwis" 
+                allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" 
+                referrerpolicy="strict-origin-when-cross-origin" 
+                allowfullscreen>
+            </iframe>
         </div>
 
-        <!-- VIDEO 4 -->
-        <div class="video-wrapper">
-            <video src="ITZ Troyaner.mov" poster="vorschau1.jpg" controls playsinline></video>
-        </div>
-        
+
+    </div>
+
 </body>
 </html>
