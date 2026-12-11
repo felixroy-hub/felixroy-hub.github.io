@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Projekt Titel | Portfolio</title>
+    <title>Lebenslauf | Creative Director</title>
     <style>
         body { 
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; 
@@ -11,7 +11,7 @@
             color: #f4f4f6; 
             max-width: 1100px; 
             margin: 0 auto; 
-            padding: 40px 20px; 
+            padding: 40px 20px 80px; 
             line-height: 1.6; 
         }
         .back-link { 
@@ -28,101 +28,234 @@
             color: #d4af37; 
         }
         h1 { 
-            margin-bottom: 10px; 
+            margin-bottom: 15px; 
             color: #f4f4f6;
         }
         .description { 
-            max-width: 700px; 
-            margin-bottom: 40px; 
+            max-width: 800px; 
+            margin-bottom: 50px; 
             color: #9e9ea7; 
+            font-size: 1.05rem;
         }
 
-        /* Bildergalerie */
-        .project-gallery { 
-            display: grid; 
-            grid-template-columns: 1fr; 
-            gap: 25px; 
-            margin-bottom: 35px;
-        }
-        .project-gallery img { 
-            width: 100%; 
-            height: auto; 
-            display: block; 
-            background-color: #18181c; 
+        /* Abschnittsüberschriften */
+        h2 {
+            font-size: 1.3rem;
+            margin-top: 55px;
+            margin-bottom: 25px;
+            border-left: 3px solid #d4af37;
+            padding-left: 15px;
+            color: #f4f4f6;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
         }
 
-        /* Video-Bereich im 16:9-Format für Vimeo */
-        .video-section {
+        /* Berufliche Stationen & Ausbildung */
+        .cv-list {
             display: flex;
             flex-direction: column;
-            gap: 35px;
-            margin-bottom: 45px;
+            gap: 20px;
         }
-        .video-wrapper { 
-            position: relative; 
-            width: 100%; 
-            aspect-ratio: 16 / 9; 
-            background-color: #18181c; 
-            overflow: hidden;
+        .cv-item {
+            background-color: #18181c;
+            padding: 25px 30px;
+            border-left: 2px solid #2a2a30;
+            transition: border-color 0.3s ease;
         }
-        .video-wrapper iframe { 
-            position: absolute; 
-            top: 0; 
-            left: 0; 
-            width: 100%; 
-            height: 100%; 
-            border: 0; 
+        .cv-item:hover {
+            border-left-color: #d4af37;
+        }
+        .cv-date {
+            display: block;
+            color: #d4af37;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            margin-bottom: 5px;
+        }
+        .cv-role {
+            font-size: 1.15rem;
+            font-weight: 600;
+            color: #f4f4f6;
+            margin-bottom: 2px;
+        }
+        .cv-company {
+            color: #9e9ea7;
+            font-size: 0.95rem;
+            margin-bottom: 12px;
+        }
+        .cv-details {
+            color: #d0d0d5;
+            font-size: 0.95rem;
+        }
+        .cv-details ul {
+            margin: 0;
+            padding-left: 18px;
+        }
+        .cv-details li {
+            margin-bottom: 4px;
+        }
+
+        /* 2-Spalten-Grid für Kompetenzen, Awards, Tools */
+        .grid-2 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 20px;
+        }
+        .info-card {
+            background-color: #18181c;
+            padding: 25px 30px;
+            border-left: 2px solid #2a2a30;
+        }
+        .info-card h3 {
+            color: #d4af37;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1.2px;
+            margin-top: 0;
+            margin-bottom: 8px;
+        }
+        .info-card p {
+            color: #d0d0d5;
+            font-size: 0.95rem;
+            margin: 0;
         }
     </style>
 </head>
 <body>
 
     <!-- Zurück-Button zur Startseite -->
-    <a href="index.html" class="back-link">← Zurück zu Ausgewählte Projekte</a>
+    <a href="index.html" class="back-link">← Zurück zur Startseite</a>
 
-    <!-- Projekttitel & Beschreibung -->
-    <h1>Editorial Serie – Berlin</h1>
-    <p class="description">Hier steht eine kurze Beschreibung zu deinem Projekt, deiner Rolle (z. B. Kamera, Schnitt, Art Direction) und dem Kunden.</p>
+    <!-- Titel & Profil -->
+    <h1>Lebenslauf</h1>
+    <p class="description">
+        Über 15 Jahre Erfahrung in internationalen Agenturen (u.&nbsp;a. Serviceplan, Scholz &amp; Friends) mit Fokus auf institutioneller Kommunikation (u.&nbsp;a. Bundesministerium für Digitales und Verkehr, Deutscher Verkehrssicherheitsrat, Kassenärztliche Bundesvereinigung, Zentralverband des Deutschen Handwerks). Expertise in der Leitung interdisziplinärer Teams und der Steuerung von 360°-Kampagnen. Spezialisiert auf kreatives Storytelling auf allen relevanten Kanälen. Vielfach ausgezeichnetes kreatives Profil (Clio, NYF, ADC).
+    </p>
 
+    <!-- Berufliche Stationen -->
+    <h2>Berufliche Stationen</h2>
+    <div class="cv-list">
 
-
-    
-
-    <div class="video-section">
-        
-        <!-- VIDEO 1  -->
-        <div class="video-wrapper">
-            <iframe 
-                src="https://player.vimeo.com/video/1253964976" 
-                title="Volksmusik" 
-                allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" 
-                referrerpolicy="strict-origin-when-cross-origin" 
-                allowfullscreen>
-            </iframe>
-        </div>
-    
-        <!-- VIDEO 2 -->
-        <div class="video-wrapper">
-            <iframe 
-                src="https://player.vimeo.com/video/1253964974" 
-                title="Metal" 
-                allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" 
-                referrerpolicy="strict-origin-when-cross-origin" 
-                allowfullscreen>
-            </iframe>
+        <div class="cv-item">
+            <span class="cv-date">08/2025 – heute</span>
+            <div class="cv-role">Freelance Creative Director</div>
+            <div class="cv-company">Berlin</div>
+            <div class="cv-details">
+                <ul>
+                    <li>Strategische Beratung und kreative Leitung für Agenturen und Direktkunden</li>
+                    <li>Schwerpunkte: Verbandskommunikation, Markenidentität, digitale Transformation und KI-Integration</li>
+                </ul>
+            </div>
         </div>
 
-        <!-- VIDEO 3  -->
-        <div class="video-wrapper">
-            <iframe 
-                src="https://player.vimeo.com/video/1253964975" 
-                title="Wetter" 
-                allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" 
-                referrerpolicy="strict-origin-when-cross-origin" 
-                allowfullscreen>
-            </iframe>
+        <div class="cv-item">
+            <span class="cv-date">11/2016 – 01/2025</span>
+            <div class="cv-role">Creative Director</div>
+            <div class="cv-company">Serviceplan Berlin</div>
+            <div class="cv-details">
+                <ul>
+                    <li>Führung und Mentoring multidisziplinärer Kreativteams</li>
+                    <li>Verantwortung für integrierte Großkampagnen (TV, Digital, OOH, Social)</li>
+                    <li>Implementierung von KI-Workflows</li>
+                    <li>Etat-Verantwortung und Neugeschäft-Akquise</li>
+                </ul>
+            </div>
         </div>
 
+        <div class="cv-item">
+            <span class="cv-date">03/2015 – 10/2016</span>
+            <div class="cv-role">Freelance Creative Director</div>
+            <div class="cv-company">Berlin</div>
+            <div class="cv-details">
+                Interim-Creative Direction für diverse Berliner Agenturen.
+            </div>
+        </div>
+
+        <div class="cv-item">
+            <span class="cv-date">10/2012 – 02/2015</span>
+            <div class="cv-role">Head of Creative</div>
+            <div class="cv-company">CMB | Trinidad und Tobago</div>
+            <div class="cv-details">
+                <ul>
+                    <li>Gesamtleitung der Kreationsabteilung in einem internationalen Marktumfeld</li>
+                    <li>Aufbau interkultureller Teamstrukturen und Modernisierung des kreativen Outputs</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="cv-item">
+            <span class="cv-date">02/2006 – 07/2012</span>
+            <div class="cv-role">Art Director &amp; Junior Art Director</div>
+            <div class="cv-company">Scholz &amp; Friends</div>
+            <div class="cv-details">
+                Konzeption und visuelle Umsetzung preisgekrönter Kampagnen für nationale Key-Accounts.
+            </div>
+        </div>
+
+        <div class="cv-item">
+            <span class="cv-date">09/2005 – 12/2005</span>
+            <div class="cv-role">Assistenzlehrer Grafikdesign</div>
+            <div class="cv-company">Krabbesholm Højskole • Skive, Dänemark</div>
+        </div>
+
+    </div>
+
+    <!-- Ausbildung -->
+    <h2>Ausbildung</h2>
+    <div class="cv-list">
+        <div class="cv-item">
+            <span class="cv-date">Abschluss: 09/2005</span>
+            <div class="cv-role">Diplom-Kommunikationsdesigner</div>
+            <div class="cv-company">Designakademie Berlin (heute SRH Berlin University of Applied Sciences)</div>
+        </div>
+    </div>
+
+    <!-- Kompetenzen & Expertise -->
+    <h2>Kompetenzen &amp; Expertise</h2>
+    <div class="grid-2">
+        <div class="info-card">
+            <h3>Inhaltsgetriebene Kommunikation</h3>
+            <p>Präzise Analyse komplexer politischer und gesellschaftlicher Themen; Zuspitzung auf wirkungsvolle Kernaussagen.</p>
+        </div>
+        <div class="info-card">
+            <h3>Leadership</h3>
+            <p>Team-Building, Ressourcenplanung, Stakeholder-Management, Mentoring.</p>
+        </div>
+        <div class="info-card">
+            <h3>Creative Excellence</h3>
+            <p>Ansprechende Übersetzung komplexer Inhalte, 360°-Kampagnen, Brand Identity, Film &amp; Motion, Copywriting.</p>
+        </div>
+        <div class="info-card">
+            <h3>Innovation</h3>
+            <p>KI-Integration (Generative AI), iterative Kampagnengestaltung, digitale Transformation der Arbeitsabläufe.</p>
+        </div>
+    </div>
+
+    <!-- Auszeichnungen -->
+    <h2>Auszeichnungen (Auswahl)</h2>
+    <div class="grid-2">
+        <div class="info-card">
+            <h3>International</h3>
+            <p>Clios, New York Festival, ADC New York, Epica, Eurobest.</p>
+        </div>
+        <div class="info-card">
+            <h3>National</h3>
+            <p>ADC Deutschland, DMMA Online Star.</p>
+        </div>
+    </div>
+
+    <!-- Tools & Sprachen -->
+    <h2>Tools &amp; Sprachen</h2>
+    <div class="grid-2">
+        <div class="info-card">
+            <h3>Software</h3>
+            <p>Adobe Creative Suite (Experte), AI-Visualization Tools (Midjourney), Video Editing.</p>
+        </div>
+        <div class="info-card">
+            <h3>Sprachen</h3>
+            <p>Deutsch (Muttersprache), Englisch (Verhandlungssicher), Schwedisch (Fließend).</p>
+        </div>
     </div>
 
 </body>
