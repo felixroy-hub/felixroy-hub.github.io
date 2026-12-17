@@ -1,11 +1,119 @@
-<div style="max-width: 900px; margin: 0 auto; text-align: center;">
-  <video 
-    controls 
-    playsinline 
-    preload="metadata" 
-    poster="vorschau.jpg" 
-    style="width: 100%; height: auto; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.4);">
-    <source src="gamechanger_weihnachten.mp4" type="video/mp4">
-    Dein Browser unterstützt leider keine HTML5-Videos.
-  </video>
-</div>
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Frohe Weihnachten</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      padding: 24px 16px;
+      /* Tiefes Mitternachtsblau mit sanftem Lichtschein in der Mitte */
+      background: radial-gradient(circle at center, #101d42 0%, #050914 100%);
+      font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      color: #f3e9d2;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    /* Die physische Weihnachtskarte */
+    .karte {
+      width: 100%;
+      max-width: 820px;
+      background: linear-gradient(145deg, #0b142e 0%, #070d1f 100%);
+      border: 1px solid rgba(212, 175, 55, 0.45); /* Feiner Goldrand */
+      border-radius: 18px;
+      padding: 24px;
+      box-shadow: 
+        0 25px 60px rgba(0, 0, 0, 0.75),
+        0 0 35px rgba(212, 175, 55, 0.12); /* Dezenter Goldschimmer */
+      text-align: center;
+      position: relative;
+    }
+
+    /* Innerer Schmuckrahmen wie bei einer geprägten Karte */
+    .karten-innenrahmen {
+      border: 1px solid rgba(212, 175, 55, 0.2);
+      border-radius: 12px;
+      padding: 20px;
+    }
+
+    video {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 8px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+    }
+
+    .grusstext {
+      margin-top: 24px;
+      padding: 0 10px;
+    }
+
+    .grusstext h1 {
+      margin: 0 0 10px 0;
+      font-size: 1.5rem;
+      font-weight: 500;
+      letter-spacing: 1px;
+      color: #e6c667; /* Warmes Gold */
+    }
+
+    .grusstext p {
+      margin: 0 auto;
+      max-width: 580px;
+      font-size: 1rem;
+      line-height: 1.6;
+      color: #cbd5e1;
+    }
+
+    .absender {
+      margin-top: 18px;
+      font-size: 0.9rem;
+      letter-spacing: 0.5px;
+      color: rgba(230, 198, 103, 0.8);
+    }
+
+    /* Anpassung für kleine Smartphone-Bildschirme */
+    @media (max-width: 600px) {
+      .karte {
+        padding: 14px;
+      }
+      .karten-innenrahmen {
+        padding: 12px;
+      }
+      .grusstext h1 {
+        font-size: 1.25rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="karte">
+    <div class="karten-innenrahmen">
+      
+      <video controls playsinline preload="metadata" poster="vorschau.jpg">
+        <source src="gamechanger_weihnachten.mp4" type="video/mp4">
+        Dein Browser unterstützt leider keine HTML5-Videos.
+      </video>
+
+      <div class="grusstext">
+        <h1>Frohe Weihnachten &amp; ein glückliches neues Jahr</h1>
+        <p>
+          Wir bedanken uns herzlich für die vertrauensvolle Zusammenarbeit und wünschen Ihnen 
+          und Ihrer Familie besinnliche Feiertage sowie einen erfolgreichen Start ins neue Jahr.
+        </p>
+        <div class="absender">Herzliche Grüße • Felix Roy</div>
+      </div>
+
+    </div>
+  </div>
+
+</body>
+</html>
