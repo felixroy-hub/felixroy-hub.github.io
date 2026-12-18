@@ -78,17 +78,33 @@
       </button>
     </div>
   </div>
-
-  <script>
+  
+ <script>
     const video = document.getElementById('karteVideo');
     const btn = document.getElementById('tonBtn');
+
+    // Ab welcher Sekunde soll die Endlosschleife starten?
+    const loopStartSekunde = 7.0; 
+
+    video.addEventListener('loadeddata', function() {
+      video.play();
+    }, { once: true });
 
     function tonEinschalten() {
       video.muted = false;
       video.currentTime = 0;
       video.play();
-      btn.style.display = 'none'; // Blendet den Button komplett aus
+      btn.style.display = 'none'; // Blendet den Button während des Abspielens aus
     }
+
+    // Am Ende: Springt in den stummen Schnee-Loop & zeigt den Button wieder zum Neustarten an
+    video.addEventListener('ended', function() {
+      video.muted = true;
+      video.currentTime = loopStartSekunde;
+      video.play();
+      btn.textContent = '🔄 Mit Ton erneut abspielen';
+      btn.style.display = 'block';
+    });
   </script>
 
 </body>
