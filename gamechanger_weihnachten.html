@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="de">
 <head>
@@ -15,7 +14,7 @@
       width: 100%;
       height: 100%;
       background-color: #070d1f;
-      overflow: hidden; /* Verhindert Scrollbalken und Layout-Schieben */
+      overflow: hidden;
       font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
     }
     .wrapper {
@@ -30,7 +29,7 @@
       position: relative;
       width: 100%;
       max-width: 900px;
-      aspect-ratio: 16 / 9; 
+      aspect-ratio: 16 / 9;
       background-color: #070d1f;
       border-radius: 12px;
       overflow: hidden;
@@ -68,7 +67,7 @@
 
   <div class="wrapper">
     <div class="video-box">
-      <video id="karteVideo" autoplay muted playsinline preload="auto" poster="gamechanger_weihnachten.webp">
+      <video id="karteVideo" muted playsinline preload="auto" poster="gamechanger_weihnachten.webp">
         <source src="gamechanger_weihnachten.mp4" type="video/mp4">
         Dein Browser unterstützt leider keine HTML5-Videos.
       </video>
@@ -78,26 +77,31 @@
       </button>
     </div>
   </div>
-  
- <script>
+
+  <script>
     const video = document.getElementById('karteVideo');
     const btn = document.getElementById('tonBtn');
+    const loopStartSekunde = 7.0;
 
-    // Ab welcher Sekunde soll die Endlosschleife starten?
-    const loopStartSekunde = 7.0; 
+    function starteVideo() {
+      video.play().catch(function(error) {
+        btn.textContent = '▶️ Karte abspielen';
+      });
+    }
 
-    video.addEventListener('loadeddata', function() {
-      video.play();
-    }, { once: true });
+    if (video.readyState >= 2) {
+      starteVideo();
+    } else {
+      video.addEventListener('loadeddata', starteVideo, { once: true });
+    }
 
     function tonEinschalten() {
       video.muted = false;
       video.currentTime = 0;
       video.play();
-      btn.style.display = 'none'; // Blendet den Button während des Abspielens aus
+      btn.style.display = 'none';
     }
 
-    // Am Ende: Springt in den stummen Schnee-Loop & zeigt den Button wieder zum Neustarten an
     video.addEventListener('ended', function() {
       video.muted = true;
       video.currentTime = loopStartSekunde;
